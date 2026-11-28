@@ -233,7 +233,8 @@
           "normal": 0.14
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636112902": {
     "race_name": "C2十組",
@@ -478,7 +479,8 @@
           "normal": 0.01
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636112903": {
     "race_name": "C2九組",
@@ -723,7 +725,8 @@
           "normal": 0.1
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636112904": {
     "race_name": "C2八組",
@@ -968,7 +971,8 @@
           "normal": 0.05
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636112905": {
     "race_name": "2歳",
@@ -3138,7 +3142,8 @@
           "normal": 0.08
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202646112902": {
     "race_name": "2歳4",
