@@ -248,7 +248,8 @@
           "normal": 0.07
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636113002": {
     "race_name": "C2",
@@ -493,7 +494,8 @@
           "normal": 0.24
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636113003": {
     "race_name": "C2七組",
@@ -723,7 +725,8 @@
           "normal": 0.12
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636113004": {
     "race_name": "C2六組",
@@ -953,7 +956,8 @@
           "normal": 0.21
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636113005": {
     "race_name": "C2五組",
@@ -5978,7 +5982,8 @@
           "normal": 0.11
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202646113002": {
     "race_name": "C114",
@@ -6198,7 +6203,8 @@
           "normal": 0.07
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202646113003": {
     "race_name": "C113",
