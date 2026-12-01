@@ -248,7 +248,8 @@
           "normal": 0.12
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644120202": {
     "race_name": "2歳四五",
@@ -478,7 +479,8 @@
           "normal": 0.24
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644120203": {
     "race_name": "カナリア特別競走(2歳)",
@@ -692,7 +694,8 @@
           "normal": 0.08
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644120204": {
     "race_name": "C2九十",
@@ -937,7 +940,8 @@
           "normal": 0.0
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644120205": {
     "race_name": "C2九十",
@@ -1182,7 +1186,8 @@
           "normal": 0.01
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644120206": {
     "race_name": "小雪賞(C1)",
@@ -1422,7 +1427,8 @@
           "normal": 0.1
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644120207": {
     "race_name": "B2三",
@@ -1667,7 +1673,8 @@
           "normal": 0.15
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644120208": {
     "race_name": "モンタナ賞(C1)",
@@ -1897,7 +1904,8 @@
           "normal": 0.1
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644120209": {
     "race_name": "ブルージルコン賞競走(B1)",
@@ -2142,7 +2150,8 @@
           "normal": 0.25
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644120210": {
     "race_name": "C1五六",
@@ -2397,7 +2406,8 @@
           "normal": 0.19
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644120211": {
     "race_name": "勝島王冠競走重賞",
@@ -2642,7 +2652,8 @@
           "normal": 0.08
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644120212": {
     "race_name": "JーPLACE館林賞競走(B3)",
@@ -2887,7 +2898,8 @@
           "normal": 0.15
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120201": {
     "race_name": "笠松デビュー馬未勝利(2歳)",
@@ -3119,7 +3131,8 @@
           "normal": 0.11
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120202": {
     "race_name": "笠松デビュー馬未勝利(2歳)",
@@ -3349,7 +3362,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120203": {
     "race_name": "フクシマ・ミヤモト爆走杯(C)",
@@ -3594,7 +3608,8 @@
           "normal": 0.11
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120204": {
     "race_name": "C級未勝利",
@@ -3824,7 +3839,8 @@
           "normal": 0.08
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120205": {
     "race_name": "恵那峡温泉特別(B)",
@@ -4069,7 +4085,8 @@
           "normal": 0.21
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120206": {
     "race_name": "ちーちゃんの衣装は何色で賞(C)",
@@ -4324,7 +4341,8 @@
           "normal": 0.2
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120207": {
     "race_name": "翔吾・陽子生涯本命記念(C)",
@@ -4554,7 +4572,8 @@
           "normal": 0.26
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120208": {
     "race_name": "祝!フーテン族5周年記念杯(C)",
@@ -4799,7 +4818,8 @@
           "normal": 0.09
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120209": {
     "race_name": "B3組",
@@ -5044,7 +5064,8 @@
           "normal": 0.02
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120210": {
     "race_name": "やまと温泉賞(B)",
@@ -5274,7 +5295,8 @@
           "normal": 0.17
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120211": {
     "race_name": "長良川温泉特別(B)",
@@ -5519,7 +5541,8 @@
           "normal": 0.05
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120212": {
     "race_name": "平湯温泉特別(A)",
@@ -5764,7 +5787,8 @@
           "normal": 0.14
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120201": {
     "race_name": "C3二",
@@ -6009,7 +6033,8 @@
           "normal": 0.02
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120202": {
     "race_name": "C3三",
@@ -6254,7 +6279,8 @@
           "normal": 0.32
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120203": {
     "race_name": "2歳未勝利",
@@ -6504,7 +6530,8 @@
           "normal": 0.13
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120204": {
     "race_name": "マルマク賞C3一",
@@ -6734,7 +6761,8 @@
           "normal": 0.15
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120205": {
     "race_name": "ディフダ賞C2",
@@ -6984,7 +7012,8 @@
           "normal": 0.14
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120206": {
     "race_name": "C3",
@@ -7234,7 +7263,8 @@
           "normal": 0.26
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120207": {
     "race_name": "C2三",
@@ -7479,7 +7509,8 @@
           "normal": 0.08
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120208": {
     "race_name": "C2二",
@@ -7724,7 +7755,8 @@
           "normal": 0.02
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120209": {
     "race_name": "C2一",
@@ -7969,7 +8001,8 @@
           "normal": 0.08
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120210": {
     "race_name": "C1",
@@ -8214,7 +8247,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120211": {
     "race_name": "地鶏日本一の徳島阿波尾鶏杯B2一",
@@ -8459,7 +8493,8 @@
           "normal": 0.05
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120212": {
     "race_name": "セントポーリア賞B2二",
@@ -8704,6 +8739,7 @@
           "normal": 0.05
         }
       }
-    }
+    },
+    "notified_predict": true
   }
 }
