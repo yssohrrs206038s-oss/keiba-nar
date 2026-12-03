@@ -3094,7 +3094,8 @@
           "normal": 0.2
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120402": {
     "race_name": "C10組",
@@ -3339,7 +3340,8 @@
           "normal": 0.08
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120403": {
     "race_name": "秋ちゃん1歳おめでとう記念(C)",
@@ -3584,7 +3586,8 @@
           "normal": 0.05
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120404": {
     "race_name": "夢見ルビィ配信一周年記念(C)",
@@ -3829,7 +3832,8 @@
           "normal": 0.07
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120405": {
     "race_name": "師走特別(A)",
@@ -4074,7 +4078,8 @@
           "normal": 0.24
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120406": {
     "race_name": "笠松けいば重賞開催日は笠ちゅーぶ!(C)",
@@ -4319,7 +4324,8 @@
           "normal": 0.05
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120407": {
     "race_name": "よし金太郎!午年記念(C)",
@@ -4549,7 +4555,8 @@
           "normal": 0.1
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647120408": {
     "race_name": "ゆき子と良子のパッパカ杯(C)",
@@ -5957,7 +5964,8 @@
           "normal": 0.31
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120402": {
     "race_name": "NewBeginning 2歳初出走",
@@ -6171,7 +6179,8 @@
           "normal": 0.14
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120403": {
     "race_name": "2歳未勝利",
@@ -6416,7 +6425,8 @@
           "normal": 0.03
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120404": {
     "race_name": "ハマル賞C3一",
@@ -6661,7 +6671,8 @@
           "normal": 0.14
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120405": {
     "race_name": "アルファ賞C3",
@@ -6896,7 +6907,8 @@
           "normal": 0.16
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120406": {
     "race_name": "C2",
@@ -7131,7 +7143,8 @@
           "normal": 0.24
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120407": {
     "race_name": "C2二",
@@ -7361,7 +7374,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650120408": {
     "race_name": "C2一",
