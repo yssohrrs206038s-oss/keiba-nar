@@ -248,7 +248,8 @@
           "normal": 0.01
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636120702": {
     "race_name": "2歳",
@@ -498,7 +499,8 @@
           "normal": 0.12
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636120703": {
     "race_name": "C2十一組",
@@ -743,7 +745,8 @@
           "normal": 0.01
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636120704": {
     "race_name": "C2十組",
@@ -988,7 +991,8 @@
           "normal": 0.01
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636120705": {
     "race_name": "C2九組",
@@ -1233,7 +1237,8 @@
           "normal": 0.13
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636120706": {
     "race_name": "C2八組",
@@ -1463,7 +1468,8 @@
           "normal": 0.14
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636120707": {
     "race_name": "C1",
@@ -1701,7 +1707,8 @@
           "normal": 0.32
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636120708": {
     "race_name": "C1",
@@ -1946,7 +1953,8 @@
           "normal": 0.13
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636120709": {
     "race_name": "C1",
@@ -2176,7 +2184,8 @@
           "normal": 0.16
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636120710": {
     "race_name": "ペリドット賞(C1)",
@@ -2421,7 +2430,8 @@
           "normal": 0.02
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636120711": {
     "race_name": "ハヤテ特別OP",
@@ -2666,7 +2676,8 @@
           "normal": 0.15
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636120712": {
     "race_name": "スプリント特別OP",
@@ -2911,7 +2922,8 @@
           "normal": 0.33
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202643120701": {
     "race_name": "2歳三",
@@ -3141,7 +3153,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202643120702": {
     "race_name": "C3四",
@@ -3386,7 +3399,8 @@
           "normal": 0.03
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202643120703": {
     "race_name": "2歳500P未満選抜馬",
@@ -3631,7 +3645,8 @@
           "normal": 0.05
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202643120704": {
     "race_name": "2歳二",
@@ -3876,7 +3891,8 @@
           "normal": 0.01
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202643120705": {
     "race_name": "C1五六",
@@ -4121,7 +4137,8 @@
           "normal": 0.03
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202643120706": {
     "race_name": "馬い!卵はサンサンエッグ津田沼店(3歳)",
@@ -4356,7 +4373,8 @@
           "normal": 0.37
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202643120707": {
     "race_name": "共鳴の先へ!市川JC61周年記念杯(C1)",
@@ -4596,7 +4614,8 @@
           "normal": 0.34
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202643120708": {
     "race_name": "柊スプリント(B3)",
@@ -4841,7 +4860,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202643120709": {
     "race_name": "タンザナイトスプリント(B3)",
@@ -5076,7 +5096,8 @@
           "normal": 0.17
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202643120710": {
     "race_name": "犬吠埼賞(C2)",
@@ -5321,7 +5342,8 @@
           "normal": 0.08
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202643120711": {
     "race_name": "シクラメン特別(B3)",
@@ -5561,7 +5583,8 @@
           "normal": 0.16
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202643120712": {
     "race_name": "聡明叡智賞(C1)",
@@ -5791,7 +5814,8 @@
           "normal": 0.17
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202648120701": {
     "race_name": "2歳疾風戦",
@@ -6041,7 +6065,8 @@
           "normal": 0.1
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202648120702": {
     "race_name": "C29組",
@@ -6286,7 +6311,8 @@
           "normal": 0.09
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202648120703": {
     "race_name": "C28組",
@@ -6516,7 +6542,8 @@
           "normal": 0.29
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202648120704": {
     "race_name": "2歳5組",
@@ -6746,7 +6773,8 @@
           "normal": 0.09
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202648120705": {
     "race_name": "C27組",
@@ -6991,7 +7019,8 @@
           "normal": 0.13
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202648120706": {
     "race_name": "第3回TRG盃(C)",
@@ -7236,7 +7265,8 @@
           "normal": 0.15
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202648120707": {
     "race_name": "C25組",
@@ -7481,7 +7511,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202648120708": {
     "race_name": "C24組",
@@ -7736,7 +7767,8 @@
           "normal": 0.14
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202648120709": {
     "race_name": "アルキオネ疾風特別(B)",
@@ -7981,7 +8013,8 @@
           "normal": 0.11
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202648120710": {
     "race_name": "すばる特別(B)",
@@ -8226,7 +8259,8 @@
           "normal": 0.13
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202648120711": {
     "race_name": "プレアデス大空特別(B)",
@@ -8471,7 +8505,8 @@
           "normal": 0.15
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202648120712": {
     "race_name": "金シャチ最終戦(C)",
@@ -8709,7 +8744,8 @@
           "normal": 0.31
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202655120701": {
     "race_name": "2歳ー5組",
@@ -8939,7 +8975,8 @@
           "normal": 0.11
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202655120702": {
     "race_name": "2歳ー4組",
@@ -9184,7 +9221,8 @@
           "normal": 0.02
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202655120703": {
     "race_name": "C2ー11組",
@@ -9414,7 +9452,8 @@
           "normal": 0.05
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202655120704": {
     "race_name": "C2ー10組",
@@ -9659,7 +9698,8 @@
           "normal": 0.13
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202655120705": {
     "race_name": "C2ー9組",
@@ -9889,7 +9929,8 @@
           "normal": 0.02
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202655120706": {
     "race_name": "C1ー8組",
@@ -10134,7 +10175,8 @@
           "normal": 0.11
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202655120707": {
     "race_name": "C1ー7組",
@@ -10379,7 +10421,8 @@
           "normal": 0.02
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202655120708": {
     "race_name": "SAGAリベンジャーズダッシュ1組(C2)",
@@ -10624,7 +10667,8 @@
           "normal": 0.22
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202655120709": {
     "race_name": "トパーズ特選(C1)",
@@ -10854,7 +10898,8 @@
           "normal": 0.25
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202655120710": {
     "race_name": "晩秋特別(B)",
@@ -11109,7 +11154,8 @@
           "normal": 0.01
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202655120711": {
     "race_name": "大雪賞(A2)",
@@ -11339,7 +11385,8 @@
           "normal": 0.13
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202655120712": {
     "race_name": "SAGAリベFEVER14(C2)",
@@ -11569,6 +11616,7 @@
           "normal": 0.02
         }
       }
-    }
+    },
+    "notified_predict": true
   }
 }
