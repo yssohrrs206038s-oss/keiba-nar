@@ -239,7 +239,8 @@
           "normal": 0.12
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202646121302": {
     "race_name": "2歳5",
