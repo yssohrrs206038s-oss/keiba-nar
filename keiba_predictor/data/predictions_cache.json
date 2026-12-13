@@ -248,7 +248,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636121402": {
     "race_name": "オッズPARK最短3分で登録賞(C2)",
@@ -503,7 +504,8 @@
           "normal": 0.13
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636121403": {
     "race_name": "新ロゴ「オッズPARK」賞(C2)",
@@ -743,7 +745,8 @@
           "normal": 0.22
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636121404": {
     "race_name": "走れ!オッズPARK賞(C2)",
@@ -988,7 +991,8 @@
           "normal": 0.16
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636121405": {
     "race_name": "輝け!オッズPARK賞(C2)",
@@ -1218,7 +1222,8 @@
           "normal": 0.21
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636121406": {
     "race_name": "騎手にエール!オッズPARK賞(B2)",
@@ -1463,7 +1468,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636121407": {
     "race_name": "オッズPARKアプリ賞(2歳)",
