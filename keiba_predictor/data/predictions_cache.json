@@ -241,7 +241,8 @@
           "normal": 0.15
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202645121802": {
     "race_name": "スパーキングデビュー新馬(2歳)",
@@ -476,7 +477,8 @@
           "normal": 0.12
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202645121803": {
     "race_name": "ジングルベル賞(2歳)",
@@ -721,7 +723,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202645121804": {
     "race_name": "パネトーネ賞(2歳)",
@@ -966,7 +969,8 @@
           "normal": 0.14
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202645121805": {
     "race_name": "ティング賞(3歳)",
@@ -1221,7 +1225,8 @@
           "normal": 0.19
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202645121806": {
     "race_name": "寒雷賞(C2)",
@@ -1451,7 +1456,8 @@
           "normal": 0.12
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202645121807": {
     "race_name": "C2五六",
@@ -1681,7 +1687,8 @@
           "normal": 0.09
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202645121808": {
     "race_name": "長きに亘りご声援ありがとうございました賞(C2)",
@@ -1911,7 +1918,8 @@
           "normal": 0.02
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202645121809": {
     "race_name": "今まで応援ありがとうございました!賞(C1)",
@@ -2144,7 +2152,8 @@
           "normal": 0.36
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202645121810": {
     "race_name": "山林堂信彦・藤江渉引退記念(B3)",
@@ -2389,7 +2398,8 @@
           "normal": 0.02
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202645121811": {
     "race_name": "やまなし畜産特別(B1B2)",
@@ -2619,7 +2629,8 @@
           "normal": 0.18
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202645121812": {
     "race_name": "48th ホワイトクリスマス賞(C1C2)",
@@ -2864,7 +2875,8 @@
           "normal": 0.14
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647121801": {
     "race_name": "C6組",
@@ -3106,7 +3118,8 @@
           "normal": 0.09
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647121802": {
     "race_name": "マリステラさんいつもありがとう(C)",
@@ -3336,7 +3349,8 @@
           "normal": 0.15
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647121803": {
     "race_name": "はるき2才誕生おめでとうレース(C)",
@@ -3568,7 +3582,8 @@
           "normal": 0.15
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647121804": {
     "race_name": "山口優輔☆京大14年完走記念(C)",
@@ -3782,7 +3797,8 @@
           "normal": 0.02
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647121805": {
     "race_name": "還暦第60回オグリン生誕祭(C)",
@@ -3996,7 +4012,8 @@
           "normal": 0.0
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647121806": {
     "race_name": "B7組",
@@ -4228,7 +4245,8 @@
           "normal": 0.09
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647121807": {
     "race_name": "B6組",
@@ -4458,7 +4476,8 @@
           "normal": 0.05
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647121808": {
     "race_name": "B5組",
@@ -4688,7 +4707,8 @@
           "normal": 0.03
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647121809": {
     "race_name": "B4組",
@@ -4902,7 +4922,8 @@
           "normal": 0.18
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647121810": {
     "race_name": "アイスチューリップ特別(C)",
@@ -5134,7 +5155,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647121811": {
     "race_name": "スノードロップ特別(C)",
@@ -5364,7 +5386,8 @@
           "normal": 0.19
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647121812": {
     "race_name": "B級サバイバル",
@@ -5594,7 +5617,8 @@
           "normal": 0.36
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650121801": {
     "race_name": "C3三",
@@ -5839,7 +5863,8 @@
           "normal": 0.1
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650121802": {
     "race_name": "NewBeginning 2歳初出走",
@@ -6053,7 +6078,8 @@
           "normal": 0.09
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650121803": {
     "race_name": "C2三",
@@ -6298,7 +6324,8 @@
           "normal": 0.14
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650121804": {
     "race_name": "ガニメデ賞C3二",
@@ -6543,7 +6570,8 @@
           "normal": 0.3
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650121805": {
     "race_name": "ステップアップ2026(2歳)",
@@ -6788,7 +6816,8 @@
           "normal": 0.03
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650121806": {
     "race_name": "C3",
@@ -7033,7 +7062,8 @@
           "normal": 0.03
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650121807": {
     "race_name": "C3一",
@@ -7247,7 +7277,8 @@
           "normal": 0.14
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650121808": {
     "race_name": "C2二",
@@ -7492,7 +7523,8 @@
           "normal": 0.05
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650121809": {
     "race_name": "C2一",
@@ -7722,7 +7754,8 @@
           "normal": 0.23
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650121810": {
     "race_name": "モミノキ賞C1",
@@ -7967,7 +8000,8 @@
           "normal": 0.0
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650121811": {
     "race_name": "近江米特別B1B2",
@@ -8197,7 +8231,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650121812": {
     "race_name": "プリンセチア賞C2",
@@ -8442,6 +8477,7 @@
           "normal": 0.14
         }
       }
-    }
+    },
+    "notified_predict": true
   }
 }
