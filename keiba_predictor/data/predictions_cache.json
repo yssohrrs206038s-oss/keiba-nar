@@ -248,7 +248,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636122002": {
     "race_name": "2歳",
@@ -498,7 +499,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636122003": {
     "race_name": "C2二組",
@@ -728,7 +730,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636122004": {
     "race_name": "C2一組",
@@ -973,7 +976,8 @@
           "normal": 0.11
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636122005": {
     "race_name": "C2",
@@ -1203,7 +1207,8 @@
           "normal": 0.13
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636122006": {
     "race_name": "C2",
@@ -1448,7 +1453,8 @@
           "normal": 0.01
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636122007": {
     "race_name": "C1",
