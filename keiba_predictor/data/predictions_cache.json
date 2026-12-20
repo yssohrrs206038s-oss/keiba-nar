@@ -258,7 +258,8 @@
           "normal": 0.22
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636122102": {
     "race_name": "C1",
@@ -508,7 +509,8 @@
           "normal": 0.29
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636122103": {
     "race_name": "C1",
@@ -753,7 +755,8 @@
           "normal": 0.03
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636122104": {
     "race_name": "C1",
@@ -983,7 +986,8 @@
           "normal": 0.05
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636122105": {
     "race_name": "C1",
@@ -1228,7 +1232,8 @@
           "normal": 0.21
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636122106": {
     "race_name": "C1五組",
@@ -1458,7 +1463,8 @@
           "normal": 0.13
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636122107": {
     "race_name": "C1四組",
@@ -3163,7 +3169,8 @@
           "normal": 0.01
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202642122102": {
     "race_name": "特選(3歳)",
@@ -3403,7 +3410,8 @@
           "normal": 0.21
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202642122103": {
     "race_name": "2歳選抜馬",
@@ -3633,7 +3641,8 @@
           "normal": 0.08
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202642122104": {
     "race_name": "ドリームチャレンジ(2歳)",
@@ -3852,7 +3861,8 @@
           "normal": 0.19
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202642122105": {
     "race_name": "ドリームチャレンジ(2歳)",
