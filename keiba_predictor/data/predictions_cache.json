@@ -2612,7 +2612,8 @@
           "normal": 0.03
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647122802": {
     "race_name": "うぎちゃみパイセン生誕祭!!!(C)",
@@ -2844,7 +2845,8 @@
           "normal": 0.03
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647122803": {
     "race_name": "善晴&葵晴お誕生日賞(C)",
@@ -3058,7 +3060,8 @@
           "normal": 0.08
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647122804": {
     "race_name": "大門と夏穂さん結婚お祝い記念(C)",
@@ -3303,7 +3306,8 @@
           "normal": 0.03
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647122805": {
     "race_name": "一発屋じゃ終われない!(C)",
@@ -3517,7 +3521,8 @@
           "normal": 0.13
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647122806": {
     "race_name": "年の瀬特別(A)",
@@ -3749,7 +3754,8 @@
           "normal": 0.09
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647122807": {
     "race_name": "HBA組合長賞(C)",
@@ -3979,7 +3985,8 @@
           "normal": 0.28
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647122808": {
     "race_name": "みさ子生誕80周年記念(B)",
