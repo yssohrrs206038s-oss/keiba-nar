@@ -253,7 +253,8 @@
           "normal": 0.13
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636123002": {
     "race_name": "C2四組",
@@ -498,7 +499,8 @@
           "normal": 0.1
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636123003": {
     "race_name": "C2三組",
@@ -728,7 +730,8 @@
           "normal": 0.12
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636123004": {
     "race_name": "C2二組",
@@ -973,7 +976,8 @@
           "normal": 0.02
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636123005": {
     "race_name": "C2一組",
@@ -1203,7 +1207,8 @@
           "normal": 0.12
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636123006": {
     "race_name": "C1",
@@ -1453,7 +1458,8 @@
           "normal": 0.12
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636123007": {
     "race_name": "C1",
@@ -3148,7 +3154,8 @@
           "normal": 0.01
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123002": {
     "race_name": "3歳三四",
@@ -3393,7 +3400,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123003": {
     "race_name": "2歳一二",
@@ -3638,7 +3646,8 @@
           "normal": 0.13
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123004": {
     "race_name": "白鳥特別競走(2歳)",
@@ -3868,7 +3877,8 @@
           "normal": 0.07
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123005": {
     "race_name": "C2七八",
@@ -4098,7 +4108,8 @@
           "normal": 0.22
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123006": {
     "race_name": "C2七八",
@@ -4343,7 +4354,8 @@
           "normal": 0.02
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123007": {
     "race_name": "C1六七八(C1七)",
@@ -6005,7 +6017,8 @@
           "normal": 0.07
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123002": {
     "race_name": "洸斗&沙綾結婚おめでとう記念(2歳)",
@@ -6240,7 +6253,8 @@
           "normal": 0.15
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123003": {
     "race_name": "人生本命記念(C)",
@@ -6472,7 +6486,8 @@
           "normal": 0.08
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123004": {
     "race_name": "四捨五入したらアラサー杯(BC)",
@@ -6717,7 +6732,8 @@
           "normal": 0.07
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123005": {
     "race_name": "かまずに言えるかな賞(C)",
@@ -6947,7 +6963,8 @@
           "normal": 0.1
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123006": {
     "race_name": "祝賀牝36歳枝里午年年女記念(B)",
@@ -7192,7 +7209,8 @@
           "normal": 0.0
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123007": {
     "race_name": "マカロン&大吉1年の締め記念(B)",
@@ -7427,7 +7445,8 @@
           "normal": 0.07
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123008": {
     "race_name": "オッズPARK杯(2歳)",
@@ -8614,7 +8633,8 @@
           "normal": 0.0
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123002": {
     "race_name": "NewBeginning 2歳初出走",
@@ -8828,7 +8848,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123003": {
     "race_name": "C3三",
@@ -9064,7 +9085,8 @@
           "normal": 0.09
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123004": {
     "race_name": "アトラス賞C3二",
@@ -9309,7 +9331,8 @@
           "normal": 0.05
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123005": {
     "race_name": "アルキオネ賞C2三",
@@ -9554,7 +9577,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123006": {
     "race_name": "C3一",
@@ -9799,7 +9823,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123007": {
     "race_name": "C2二",
@@ -10044,7 +10069,8 @@
           "normal": 0.03
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123008": {
     "race_name": "C2一",
