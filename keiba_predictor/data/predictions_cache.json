@@ -248,7 +248,8 @@
           "normal": 0.12
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636123102": {
     "race_name": "C1",
@@ -493,7 +494,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636123103": {
     "race_name": "C1",
@@ -723,7 +725,8 @@
           "normal": 0.14
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636123104": {
     "race_name": "C1",
@@ -973,7 +976,8 @@
           "normal": 0.09
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636123105": {
     "race_name": "C1",
@@ -1223,7 +1227,8 @@
           "normal": 0.13
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636123106": {
     "race_name": "C1四組",
@@ -1453,7 +1458,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636123107": {
     "race_name": "C1三組",
@@ -1703,7 +1709,8 @@
           "normal": 0.18
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636123108": {
     "race_name": "C1二組",
@@ -1933,7 +1940,8 @@
           "normal": 0.12
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636123109": {
     "race_name": "paca paca賞(C1)",
@@ -2178,7 +2186,8 @@
           "normal": 0.1
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636123110": {
     "race_name": "歳末特別(A)",
@@ -2423,7 +2432,8 @@
           "normal": 0.08
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636123111": {
     "race_name": "2026ファイナル特別(A)",
@@ -2668,7 +2678,8 @@
           "normal": 0.11
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202636123112": {
     "race_name": "桐花賞重賞",
@@ -2913,7 +2924,8 @@
           "normal": 0.17
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123101": {
     "race_name": "掃納賞(3歳)",
@@ -3158,7 +3170,8 @@
           "normal": 0.25
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123102": {
     "race_name": "3歳一二",
@@ -3403,7 +3416,8 @@
           "normal": 0.1
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123103": {
     "race_name": "六花賞(2歳)",
@@ -3648,7 +3662,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123104": {
     "race_name": "C2三",
@@ -3893,7 +3908,8 @@
           "normal": 0.03
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123105": {
     "race_name": "C2四五六(C2五)",
@@ -4138,7 +4154,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123106": {
     "race_name": "C2四五六(C2五)",
@@ -4383,7 +4400,8 @@
           "normal": 0.0
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123107": {
     "race_name": "C2四五六(C2五)",
@@ -4628,7 +4646,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123108": {
     "race_name": "六郷橋賞(C1四)",
@@ -4873,7 +4892,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123109": {
     "race_name": "大つごもり賞(C1四)",
@@ -5103,7 +5123,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123110": {
     "race_name": "東京2歳優駿牝馬競走重賞",
@@ -5348,7 +5369,8 @@
           "normal": 0.16
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123111": {
     "race_name": "カウントダウン2027特別競走(C1四)",
@@ -5583,7 +5605,8 @@
           "normal": 0.11
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202644123112": {
     "race_name": "おおとり賞競走(B3)",
@@ -5828,7 +5851,8 @@
           "normal": 0.14
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123101": {
     "race_name": "C9組",
@@ -6042,7 +6066,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123102": {
     "race_name": "C8組",
@@ -6287,7 +6312,8 @@
           "normal": 0.03
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123103": {
     "race_name": "笠松けいば重賞開催日は笠ちゅーぶ!(C)",
@@ -6501,7 +6527,8 @@
           "normal": 0.13
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123104": {
     "race_name": "第2回あつまくう記念(C)",
@@ -6720,7 +6747,8 @@
           "normal": 0.05
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123105": {
     "race_name": "歳末招福!フィーバーレース(C)",
@@ -6939,7 +6967,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123106": {
     "race_name": "さとみ夫婦一年ありがとう(C)",
@@ -7171,7 +7200,8 @@
           "normal": 0.05
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123107": {
     "race_name": "OKB大垣共立銀行杯(C)",
@@ -7403,7 +7433,8 @@
           "normal": 0.11
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123108": {
     "race_name": "美酒と喰MARCO開店30年杯",
@@ -7633,7 +7664,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123109": {
     "race_name": "オッズPARK2026千秋楽",
@@ -7847,7 +7879,8 @@
           "normal": 0.12
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123110": {
     "race_name": "大晦日特別(A)",
@@ -8097,7 +8130,8 @@
           "normal": 0.4
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202647123111": {
     "race_name": "東海ゴールドカップ重賞",
@@ -8347,7 +8381,8 @@
           "normal": 0.25
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123101": {
     "race_name": "C2",
@@ -8577,7 +8612,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123102": {
     "race_name": "C2二",
@@ -8797,7 +8833,8 @@
           "normal": 0.12
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123103": {
     "race_name": "C3三",
@@ -9042,7 +9079,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123104": {
     "race_name": "メローペ賞C3二",
@@ -9287,7 +9325,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123105": {
     "race_name": "マイア賞C3",
@@ -9532,7 +9571,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123106": {
     "race_name": "C3一",
@@ -9767,7 +9807,8 @@
           "normal": 0.09
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123107": {
     "race_name": "C2一",
@@ -10012,7 +10053,8 @@
           "normal": 0.02
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123108": {
     "race_name": "C1",
@@ -10257,7 +10299,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123109": {
     "race_name": "森脇梨々夏☆来場記念B2二",
@@ -10502,7 +10545,8 @@
           "normal": 0.01
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123110": {
     "race_name": "メイショウシャーク☆フォーエバーB1B2",
@@ -10732,7 +10776,8 @@
           "normal": 0.17
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123111": {
     "race_name": "園田ジュニアカップ重賞",
@@ -10977,7 +11022,8 @@
           "normal": 0.15
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202650123112": {
     "race_name": "2026HUKファイナルB2一",
@@ -11207,7 +11253,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202654123101": {
     "race_name": "C3ー11",
@@ -11452,7 +11499,8 @@
           "normal": 0.02
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202654123102": {
     "race_name": "C3ー10",
@@ -11697,7 +11745,8 @@
           "normal": 0.07
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202654123103": {
     "race_name": "C3ー9",
@@ -11927,7 +11976,8 @@
           "normal": 0.06
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202654123104": {
     "race_name": "C3ー8",
@@ -12141,7 +12191,8 @@
           "normal": 0.02
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202654123105": {
     "race_name": "C3ー6",
@@ -12371,7 +12422,8 @@
           "normal": 0.11
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202654123106": {
     "race_name": "C3ー5",
@@ -12601,7 +12653,8 @@
           "normal": 0.07
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202654123107": {
     "race_name": "Aー5",
@@ -12846,7 +12899,8 @@
           "normal": 0.17
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202654123108": {
     "race_name": "高知県知事賞[近畿・四国・九州交流]重賞",
@@ -13096,7 +13150,8 @@
           "normal": 0.33
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202654123109": {
     "race_name": "オッズPARK特別",
@@ -13316,7 +13371,8 @@
           "normal": 0.11
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202654123110": {
     "race_name": "Aー3",
@@ -13561,7 +13617,8 @@
           "normal": 0.31
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202654123111": {
     "race_name": "Aー2",
@@ -13797,7 +13854,8 @@
           "normal": 0.11
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202654123112": {
     "race_name": "2026ファイナルレース(C3)",
@@ -14032,6 +14090,7 @@
           "normal": 0.19
         }
       }
-    }
+    },
+    "notified_predict": true
   }
 }
