@@ -248,7 +248,8 @@
           "normal": 0.03
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202745010202": {
     "race_name": "羽根つき賞(3歳)",
@@ -498,7 +499,8 @@
           "normal": 0.09
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202745010203": {
     "race_name": "めんこ賞(C3)",
@@ -743,7 +745,8 @@
           "normal": 0.03
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202745010204": {
     "race_name": "いろはかるた賞(C3)",
@@ -988,7 +991,8 @@
           "normal": 0.02
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202745010205": {
     "race_name": "だるま落とし賞(3歳)",
@@ -3136,7 +3140,8 @@
           "normal": 0.1
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202748010202": {
     "race_name": "C22組",
@@ -6044,7 +6049,8 @@
           "normal": 0.0
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202750010202": {
     "race_name": "3歳未勝利二",
@@ -6289,7 +6295,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202750010203": {
     "race_name": "3歳未勝利一",
@@ -6539,7 +6546,8 @@
           "normal": 0.07
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202750010204": {
     "race_name": "タイゲタ賞C3一",
@@ -6769,7 +6777,8 @@
           "normal": 0.04
         }
       }
-    }
+    },
+    "notified_predict": true
   },
   "202750010205": {
     "race_name": "エレクトラ賞C3",
